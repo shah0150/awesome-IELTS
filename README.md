@@ -30,6 +30,7 @@ If you need someone to look at your letters and essay, please email it to me at 
 - [Cambridge IELTS books (1 - 15)](https://ieltspracticeonline.com/download-all-cambridge-ielts-books-pdfaudio-1-14/)
 - [IELTS UP Academic Reading tests](https://ielts-up.com/reading/ielts-reading-practice.html#academic)
 - [IELTS UP General Reading tests](https://ielts-up.com/reading/ielts-reading-practice.html#general)
+- [Word Ladder & Word Chain](https://getwordladder.com/) - Free daily English vocabulary and spelling transformation puzzles (4-letter, 5-letter, and word-chain modes) with instant solver feedback.
 
 ## Writing
 
